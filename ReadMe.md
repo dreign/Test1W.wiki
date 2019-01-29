@@ -1,6 +1,6 @@
-Welcome to the Test1W wiki!
+# Welcome to the Test1W wiki!
 
-基本硬件展示
+## 基本硬件展示
 处理器	英特尔 第四代酷睿 i3-4170 @ 3.70GHz 双核
 主板	技嘉 H81M-S1
 内存	16 GB ( 金士顿 DDR3 1600MHz )
@@ -10,7 +10,7 @@ Welcome to the Test1W wiki!
 网卡	瑞昱 RTL8168/8111/8112 Gigabit Ethernet Controller / 技嘉
 声卡	英特尔 英特尔 显示器音频 @ 英特尔 Haswell  高保真音频
 
- 
+## 个语言性能：
 C++：	Running Time:0ms，total:60000
 	gcc version 6.3.0 (MinGW.org GCC-6.3.0-1)，Thread model: win32
 
