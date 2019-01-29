@@ -2,15 +2,23 @@
 
 ## 基本硬件展示
 处理器	英特尔 第四代酷睿 i3-4170 @ 3.70GHz 双核
+
 主板	技嘉 H81M-S1
+
 内存	16 GB ( 金士顿 DDR3 1600MHz )
+
 主硬盘	 OV-Blitz240GBSSD ( 240 GB / 固态硬盘 )
+
 主显卡	AMD Radeon R5 230 ( 1 GB )
+
 显示器	戴尔 DELA104 DELL E2418HN ( 24 英寸  )
+
 网卡	瑞昱 RTL8168/8111/8112 Gigabit Ethernet Controller / 技嘉
+
 声卡	英特尔 英特尔 显示器音频 @ 英特尔 Haswell  高保真音频
 
-## 个语言性能：
+## 各语言性能：
+
 C++：	Running Time:0ms，total:60000
 	gcc version 6.3.0 (MinGW.org GCC-6.3.0-1)，Thread model: win32
 
